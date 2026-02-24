@@ -1,0 +1,16 @@
+{
+	"$schema": "https://unpkg.com/jsrepo@1.41.2/schemas/project-config.json",
+	"repos": [
+		"https://reactbits.dev/default"
+	],
+	"includeTests": false,
+	"watermark": true,
+	"configFiles": {},
+	"paths": {
+		"*": "./src/blocks",
+		"Animations": "./src/Animations",
+		"TextAnimations": "./src/TextAnimations",
+		"Components": "./src/Components",
+		"Backgrounds": "./src/Backgrounds"
+	}
+}
